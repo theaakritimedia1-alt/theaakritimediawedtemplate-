@@ -1,0 +1,1025 @@
+<!DOCTYPE html>
+<!--
+  Aarav & Ananya — digital wedding invitation (single file, no build step, no backend).
+  CONSENT NOTE: the supplied brief says public sharing is NOT approved. Publish only after
+  explicit consent from both families. All names/contacts in the brief are fictional samples.
+  EDIT POINTS: (1) HTML sections marked "DATA:" hold the wedding details.
+               (2) The CONFIG object at the top of the <script> holds timezone, share text, etc.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aarav &amp; Ananya — Wedding Invitation · 14 February 2027</title>
+<meta name="description" content="With love, laughter and blessings, the Sharma &amp; Reddy families invite you to celebrate the wedding of Aarav and Ananya on 14 February 2027 in Bengaluru.">
+<!-- noindex asks search engines not to list this page. It is NOT privacy protection: anyone with the link can open it. -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#5e1424">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%235e1424'/%3E%3Ctext x='32' y='41' font-size='24' text-anchor='middle' fill='%23c9a96a' font-family='Georgia,serif'%3EA%26A%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aarav &amp; Ananya — Wedding Invitation">
+<meta property="og:description" content="Join the Sharma &amp; Reddy families to celebrate the beginning of forever — 14 February 2027, Bengaluru.">
+<!-- AFTER DEPLOYMENT: replace with absolute URLs, e.g. https://your-domain.example/assets/couple_hero.jpg and add <meta property="og:url"> -->
+<meta property="og:image" content="assets/couple_hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Aarav &amp; Ananya — Wedding Invitation">
+<meta name="twitter:description" content="14 February 2027 · Bengaluru. With love, laughter and blessings.">
+<meta name="twitter:image" content="assets/couple_hero.jpg">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+:root{
+  --burgundy:#5e1424;--maroon:#7a1f2b;--gold:#c9a96a;--gold-deep:#8a6a2f;--gold-soft:#e8d6ab;
+  --ivory:#fbf5ea;--champagne:#f1e4c8;--blush:#f6e6e3;--rose:#c98f8f;--sage:#9caf88;--sage-tint:#eef2e8;
+  --ink:#2b1a1d;--muted:#65504f;
+  --serif:"Cormorant Garamond","Playfair Display","Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+html.intro-open,html.intro-open body,html.lb-open,html.lb-open body{overflow:hidden}
+body{margin:0;font:400 1rem/1.65 var(--sans);color:var(--ink);background:var(--ivory);overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:var(--burgundy)}
+h1,h2,h3,p{margin-top:0}
+:focus-visible{outline:3px solid var(--gold-deep);outline-offset:3px}
+.dark :focus-visible,.intro :focus-visible,.hero :focus-visible,.lb :focus-visible{outline-color:#f3dfae}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:200;background:var(--ivory);color:var(--burgundy);padding:12px 16px;border-radius:8px;font-weight:600}
+.skip-link:focus{top:12px}
+.wrap{max-width:68rem;margin:0 auto;padding:0 max(20px,env(safe-area-inset-right)) 0 max(20px,env(safe-area-inset-left))}
+section{padding:clamp(64px,11vw,120px) 0;position:relative}
+.eyebrow{font:600 .75rem/1.3 var(--sans);letter-spacing:.28em;text-transform:uppercase;color:var(--gold-deep);text-align:center;margin:0 0 14px}
+.dark .eyebrow,.hero .eyebrow{color:var(--gold-soft)}
+.display{font-family:var(--serif);font-weight:500;font-size:clamp(2.1rem,8vw,3.4rem);line-height:1.08;color:var(--burgundy);text-align:center;margin:0 0 .4em}
+.dark .display{color:var(--ivory)}
+.lede{max-width:36rem;margin:0 auto 2.2rem;text-align:center;color:var(--muted)}
+.dark .lede{color:#ecd9c0}
+.orn{display:flex;align-items:center;justify-content:center;gap:14px;color:var(--gold);margin:0 auto 28px;max-width:20rem}
+.orn::before,.orn::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,currentColor)}
+.orn::after{transform:scaleX(-1)}
+.orn svg{width:30px;height:30px;flex:none}
+.dark{background:var(--burgundy);color:var(--ivory)}
+.tint-blush{background:var(--blush)}
+.tint-sage{background:var(--sage-tint)}
+.btn{min-height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--gold-deep);background:transparent;color:var(--burgundy);font:600 .875rem/1.2 var(--sans);letter-spacing:.03em;display:inline-flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;text-decoration:none;text-align:center;transition:background-color .25s,color .25s}
+.btn:hover{background:rgba(201,169,106,.22)}
+.btn-solid{background:var(--burgundy);color:var(--ivory);border-color:var(--burgundy)}
+.btn-solid:hover{background:var(--maroon)}
+.btn-gold{background:var(--gold);color:#3a1018;border-color:var(--gold)}
+.btn-gold:hover{background:#d8bb80}
+.dark .btn:not(.btn-gold){color:var(--ivory);border-color:var(--gold)}
+.row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+
+/* ---------- Intro / envelope ---------- */
+.intro{display:none}
+.intro-ready .intro{position:fixed;inset:0;z-index:100;display:grid;place-content:center;justify-items:center;gap:26px;padding:env(safe-area-inset-top) 20px env(safe-area-inset-bottom);background:radial-gradient(ellipse at 50% 30%,#7a1f2b 0%,#5e1424 55%,#3d0c18 100%);color:var(--ivory);text-align:center;transition:opacity .7s ease}
+.intro.is-leaving{opacity:0;pointer-events:none}
+.intro-kicker{font:600 .75rem/1.4 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--gold-soft);margin:0}
+.skip{position:absolute;top:max(14px,env(safe-area-inset-top));right:max(14px,env(safe-area-inset-right));min-height:44px;min-width:44px;padding:0 18px;border-radius:999px;border:1px solid rgba(232,214,171,.7);background:rgba(0,0,0,.18);color:var(--ivory);font:600 .85rem var(--sans);letter-spacing:.06em;cursor:pointer}
+.env{position:relative;width:min(84vw,340px);aspect-ratio:3/2;perspective:1100px;margin-top:40px}
+.env-back{position:absolute;inset:0;background:#6d1a29;border-radius:6px;box-shadow:0 24px 50px -20px rgba(0,0,0,.6)}
+.env-flap{position:absolute;left:0;right:0;top:0;height:55%;background:#8b2635;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top center;z-index:4;transition:transform .8s cubic-bezier(.4,.1,.2,1),z-index 0s .4s;backface-visibility:visible}
+.env-card{position:absolute;left:7%;right:7%;top:9%;bottom:9%;background:var(--ivory);border-radius:4px;z-index:1;display:grid;place-content:center;gap:4px;color:var(--burgundy);transition:transform 1s cubic-bezier(.3,.7,.2,1) .7s;box-shadow:0 2px 10px rgba(0,0,0,.2)}
+.env-card b{font:500 clamp(1.3rem,6vw,1.7rem)/1.1 var(--serif)}
+.env-card span{font:600 .68rem var(--sans);letter-spacing:.24em;color:var(--gold-deep)}
+.env-pocket{position:absolute;inset:0;background:linear-gradient(180deg,#7a1f2b,#661626);clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%);z-index:2;border-radius:6px}
+.seal{position:absolute;left:50%;top:55%;width:60px;height:60px;margin:-30px 0 0 -30px;border-radius:50%;border:2px solid #e3c98b;background:radial-gradient(circle at 35% 30%,#d8b86f,#9c7a34);color:#3a1018;font:700 .95rem var(--serif);z-index:6;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.4);transition:opacity .4s,transform .4s}
+.seal:hover{transform:scale(1.06)}
+.tap{font:400 .9rem var(--sans);color:var(--gold-soft);margin:0;letter-spacing:.04em}
+.intro.is-open .env-flap{transform:rotateX(180deg);z-index:0}
+.intro.is-open .env-card{transform:translateY(-52%)}
+.intro.is-open .seal{opacity:0;transform:scale(.8);pointer-events:none}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:grid;place-items:center;text-align:center;color:var(--ivory);background:radial-gradient(ellipse at 50% 20%,#7a1f2b,#3d0c18);overflow:hidden;isolation:isolate}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;z-index:-3;transform-origin:50% 40%;animation:kb 26s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.08)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(180deg,rgba(36,6,14,.64) 0%,rgba(36,6,14,.4) 38%,rgba(36,6,14,.82) 100%)}
+.hero-inner{position:relative;z-index:1;width:100%;max-width:44rem;padding:calc(64px + env(safe-area-inset-top)) 22px calc(64px + env(safe-area-inset-bottom))}
+.hero-arch{position:relative;margin:0 auto 26px;max-width:540px;padding:clamp(48px,12vw,84px) clamp(14px,5vw,44px) 34px;border:1px solid rgba(232,214,171,.75);border-radius:999px 999px 0 0}
+.hero-arch::before{content:"";position:absolute;inset:8px;border:1px solid rgba(232,214,171,.35);border-radius:inherit;pointer-events:none}
+.hero-flower{width:34px;height:34px;color:var(--gold);margin:0 auto 10px}
+.hero h1{font:500 clamp(3rem,15vw,5.6rem)/.98 var(--serif);margin:0;text-shadow:0 2px 24px rgba(0,0,0,.45)}
+.hero h1 span{display:block}
+.hero h1 .amp{font-size:.5em;color:var(--gold);font-style:italic;line-height:1.2}
+.hero-date{margin:22px 0 0;font:600 .9rem/1.5 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold-soft)}
+.hero-line{font:italic 400 clamp(1.15rem,4.6vw,1.5rem)/1.5 var(--serif);max-width:32rem;margin:0 auto 26px;text-shadow:0 1px 12px rgba(0,0,0,.5)}
+.hero-cue{display:inline-block;color:var(--gold-soft);font:600 .72rem var(--sans);letter-spacing:.26em;text-transform:uppercase;text-decoration:none;padding:12px}
+.floaters{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.floaters svg{position:absolute;color:var(--gold);opacity:.45;animation:drift 16s ease-in-out infinite alternate}
+.floaters .f1{width:90px;height:90px;left:-18px;top:12%}
+.floaters .f2{width:64px;height:64px;right:6%;top:24%;animation-delay:-5s}
+.floaters .f3{width:110px;height:110px;right:-28px;bottom:10%;animation-delay:-9s}
+.floaters .f4{width:52px;height:52px;left:9%;bottom:14%;animation-delay:-3s}
+@keyframes drift{from{transform:translate3d(0,0,0) rotate(0)}to{transform:translate3d(10px,-22px,0) rotate(24deg)}}
+.spark{position:absolute;bottom:-10px;width:4px;height:4px;border-radius:50%;background:var(--gold);opacity:0;animation:rise var(--t,14s) linear var(--dl,0s) infinite}
+@keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:.7}100%{transform:translateY(-105vh);opacity:0}}
+.hero-inner>*{transition:opacity 1s ease,transform 1s cubic-bezier(.2,.7,.2,1)}
+.hero-inner>:nth-child(2){transition-delay:.15s}.hero-inner>:nth-child(3){transition-delay:.3s}.hero-inner>:nth-child(4){transition-delay:.45s}
+.intro-ready:not(.revealed) .hero-inner>*{opacity:0;transform:translateY(20px)}
+.ph{position:relative;background:linear-gradient(160deg,var(--champagne),#e9d2cf)}
+.ph.has-missing::after{content:"A & A";position:absolute;inset:0;display:grid;place-items:center;font:500 2.2rem var(--serif);color:var(--gold-deep)}
+img.is-missing{visibility:hidden}
+
+/* ---------- Countdown ---------- */
+#countdown{text-align:center}
+.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:520px;margin:0 auto 20px}
+.cd div{border:1px solid rgba(201,169,106,.55);border-radius:14px;padding:14px 4px 10px;background:rgba(255,255,255,.04)}
+.cd span{display:block;font:500 clamp(2rem,10vw,3.2rem)/1 var(--serif);font-variant-numeric:tabular-nums;color:var(--gold-soft)}
+.cd small{display:block;margin-top:6px;font:600 .66rem var(--sans);letter-spacing:.18em;text-transform:uppercase;color:#e7d4bb}
+.cd-msg{font:italic 500 1.4rem/1.4 var(--serif);color:var(--gold-soft);max-width:30rem;margin:0 auto}
+.cd-when{color:#ecd9c0;margin:0 0 26px}
+
+/* ---------- Arch frames & families ---------- */
+.arch{position:relative;width:min(100%,280px);margin:0 auto}
+.arch::before{content:"";position:absolute;inset:-9px;border:1px solid var(--gold);border-radius:999px 999px 18px 18px;pointer-events:none}
+.arch-in{aspect-ratio:4/5;border-radius:999px 999px 12px 12px;overflow:hidden}
+.arch-in img{width:100%;height:100%;object-fit:cover;object-position:50% 28%}
+.fam{display:grid;gap:44px;justify-items:center;margin-top:20px}
+.fam-card{text-align:center;max-width:22rem}
+.fam-card .role{font:600 .72rem var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--gold-deep);margin:26px 0 6px}
+.fam-card h3{font:500 2rem/1.1 var(--serif);color:var(--burgundy);margin:0 0 8px}
+.fam-card p{margin:0;color:var(--muted)}
+.fam-amp{font:italic 500 2.6rem var(--serif);color:var(--gold-deep);line-height:1}
+@media (min-width:820px){.fam{grid-template-columns:1fr auto 1fr;align-items:center;gap:32px}}
+
+/* ---------- Story ---------- */
+.story{list-style:none;margin:0 auto;padding:0;max-width:40rem;position:relative}
+.story::before{content:"";position:absolute;left:50%;top:6px;bottom:6px;width:1px;background:linear-gradient(var(--gold),var(--gold-deep));transform:translateX(-.5px)}
+.story li{position:relative;text-align:center;padding:0 0 38px}
+.story li::before{content:"";position:absolute;left:50%;top:-2px;width:11px;height:11px;margin-left:-5.5px;background:var(--blush);border:2px solid var(--gold-deep);transform:rotate(45deg)}
+.story time{display:inline-block;background:var(--blush);padding:14px 14px 4px;font:600 .78rem var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold-deep)}
+.story p{display:inline-block;background:var(--blush);margin:0;padding:2px 14px 6px;font:500 clamp(1.25rem,4.5vw,1.6rem)/1.35 var(--serif);color:var(--burgundy);max-width:26rem}
+.story-photo{margin:0 auto 52px}
+
+/* ---------- Gallery ---------- */
+.gallery{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:12px max(20px,env(safe-area-inset-left)) 24px;scrollbar-width:thin;scrollbar-color:var(--gold) transparent}
+.gitem{flex:0 0 min(76vw,300px);scroll-snap-align:center;margin:0}
+.gbtn{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:150px 150px 14px 14px;overflow:hidden;aspect-ratio:4/5;position:relative}
+.gbtn .ph{position:absolute;inset:0}
+.gbtn img{width:100%;height:100%;object-fit:cover;object-position:50% 28%}
+.gitem figcaption{text-align:center;font:500 1.2rem var(--serif);color:var(--burgundy);margin-top:12px}
+.gnav{margin-top:6px}
+@media (min-width:900px){.gitem{flex-basis:320px}.gallery{justify-content:flex-start}}
+
+/* ---------- Lightbox ---------- */
+.lb{position:fixed;inset:0;z-index:150;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:8px;padding:max(56px,env(safe-area-inset-top)) max(8px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom)) max(8px,env(safe-area-inset-left));background:rgba(28,6,12,.98);color:var(--ivory)}
+.lb-fig{margin:0;min-width:0;display:grid;justify-items:center;gap:12px;max-height:100%}
+.lb-fig img{max-width:100%;max-height:calc(100vh - 180px);max-height:calc(100dvh - 180px);width:auto;height:auto;object-fit:contain;border-radius:6px}
+.lb-miss{display:grid;place-items:center;width:min(80vw,360px);aspect-ratio:4/5;border:1px solid var(--gold);border-radius:150px 150px 10px 10px;font:500 1.6rem var(--serif);color:var(--gold-soft)}
+.lb-fig figcaption{font:500 1.25rem var(--serif);text-align:center}
+.lb button{min-width:44px;min-height:44px;border-radius:50%;border:1px solid rgba(232,214,171,.6);background:rgba(0,0,0,.3);color:var(--ivory);font:400 1.6rem/1 var(--sans);cursor:pointer}
+.lb-close{position:absolute;top:max(10px,env(safe-area-inset-top));right:max(10px,env(safe-area-inset-right))}
+
+/* ---------- Schedule ---------- */
+.timeline{list-style:none;margin:0 auto;padding:0 0 0 30px;max-width:52rem;position:relative}
+.timeline::before{content:"";position:absolute;left:10px;top:12px;bottom:12px;width:1px;background:linear-gradient(var(--gold),var(--gold-deep))}
+.ev{position:relative;margin:0 0 30px}
+.ev .dot{position:absolute;left:-30px;top:26px;width:21px;height:21px;border-radius:50%;border:2px solid var(--gold-deep);background:linear-gradient(135deg,var(--c1) 50%,var(--c2,var(--c1)) 50%)}
+.card{position:relative;background:#fff;border:1px solid #e8d9b8;border-radius:18px;padding:26px 22px 22px;box-shadow:0 14px 34px -22px rgba(94,20,36,.45);overflow:hidden}
+.card::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,var(--c1) 50%,var(--c2,var(--c1)) 50%)}
+.when{font:600 .74rem var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold-deep);margin:0 0 4px}
+.card h3{font:500 clamp(1.7rem,6vw,2.1rem)/1.1 var(--serif);color:var(--burgundy);margin:0 0 14px}
+.meta{margin:0 0 18px;display:grid;gap:12px}
+.meta dt{font:600 .68rem var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.meta dd{margin:2px 0 0}
+.sw{display:inline-block;width:16px;height:16px;border-radius:50%;vertical-align:-3px;margin-right:8px;border:1px solid rgba(0,0,0,.25);background:linear-gradient(135deg,var(--c1) 50%,var(--c2,var(--c1)) 50%)}
+.actions{display:flex;flex-wrap:wrap;gap:8px}
+.note{font-size:.85rem;color:var(--muted);text-align:center;max-width:36rem;margin:0 auto 22px}
+@media (min-width:640px){.meta{grid-template-columns:repeat(2,1fr)}}
+
+/* ---------- Directions / travel ---------- */
+.vgrid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));margin-bottom:46px}
+.vcard{background:rgba(255,255,255,.75);border:1px solid #cfd8c3;border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:6px}
+.vcard h3{font:500 1.45rem/1.15 var(--serif);color:var(--burgundy);margin:0}
+.vcard p{margin:0;color:var(--muted);font-size:.95rem}
+.vcard .btn{margin-top:auto;align-self:flex-start}
+.vcard .for{font:600 .68rem var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--gold-deep)}
+.travel{display:grid;gap:26px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.travel h3{font:500 1.6rem var(--serif);color:var(--burgundy);margin:0 0 10px}
+.travel ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.travel li{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;border-bottom:1px solid #cfd8c3;padding-bottom:8px}
+.travel a{min-height:44px;display:inline-flex;align-items:center;font-weight:600}
+
+/* ---------- RSVP ---------- */
+.rsvp-box{max-width:34rem;margin:0 auto;border:1px solid rgba(201,169,106,.55);border-radius:20px;padding:24px 20px;background:rgba(255,255,255,.04)}
+.field{display:grid;gap:6px;margin-bottom:16px}
+.field label,.field legend{font:600 .82rem var(--sans);letter-spacing:.06em;color:var(--gold-soft)}
+.field input,.field select{min-height:48px;border-radius:12px;border:1px solid var(--gold);background:var(--ivory);color:var(--ink);padding:0 14px;font:400 1rem var(--sans);width:100%}
+fieldset.field{border:0;padding:0;margin:0 0 16px;min-width:0}
+.chk{display:flex;align-items:center;gap:10px;min-height:44px;color:var(--ivory)}
+.chk input{width:22px;height:22px;accent-color:var(--gold)}
+.status{min-height:1.4em;margin:12px 0 0;color:var(--gold-soft);font-size:.92rem;text-align:center}
+.fine{font-size:.82rem;color:#e0cdb4;text-align:center;margin:14px 0 0}
+.contact{text-align:center;margin-top:28px;color:#ecd9c0}
+.contact strong{color:var(--ivory)}
+
+/* ---------- Blessings / footer ---------- */
+#blessings{text-align:center}
+.close-line{font:italic 500 clamp(1.45rem,5.4vw,2.1rem)/1.4 var(--serif);color:var(--burgundy);max-width:34rem;margin:34px auto 18px}
+.parents{color:var(--muted);margin:0 0 28px}
+footer{background:var(--burgundy);color:#ecd9c0;text-align:center;padding:48px 20px calc(110px + env(safe-area-inset-bottom));font-size:.9rem}
+footer b{display:block;font:500 1.8rem var(--serif);color:var(--ivory);margin-bottom:4px}
+footer a{color:var(--gold-soft)}
+
+/* ---------- Floating dock & music ---------- */
+.dock{position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:40;display:flex;gap:2px;padding:6px;border-radius:999px;background:rgba(251,245,234,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(201,169,106,.7);box-shadow:0 10px 30px -12px rgba(0,0,0,.45)}
+.dock a{min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center;padding:0 16px;border-radius:999px;color:var(--burgundy);font:600 .82rem var(--sans);text-decoration:none;letter-spacing:.03em}
+.dock a:hover{background:rgba(201,169,106,.28)}
+@media (max-width:359px){.dock a{padding:0 10px;font-size:.78rem}}
+.music{position:fixed;top:max(12px,env(safe-area-inset-top));right:max(12px,env(safe-area-inset-right));z-index:45;display:flex;gap:6px}
+.music button{width:44px;height:44px;border-radius:50%;border:1px solid rgba(201,169,106,.8);background:rgba(36,6,14,.62);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:var(--ivory);display:grid;place-items:center;cursor:pointer;padding:0}
+.music svg{width:20px;height:20px;fill:currentColor}
+.music .i-on{display:none}
+.music button[aria-pressed="true"] .i-on{display:block}
+.music button[aria-pressed="true"] .i-off{display:none}
+
+/* ---------- Scroll reveals ---------- */
+.reveal-ready .reveal{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.reveal-ready .reveal.in{opacity:1;transform:none}
+.reveal-ready .gitem.reveal img,.reveal-ready .story-photo.reveal img{transform:scale(1.14);transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.reveal-ready .gitem.reveal.in img,.reveal-ready .story-photo.reveal.in img{transform:scale(1)}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal-ready .reveal{opacity:1!important;transform:none!important}
+  .intro-ready:not(.revealed) .hero-inner>*{opacity:1;transform:none}
+  .spark,.floaters svg{display:none}
+}
+@media (max-width:359px){.hero-arch{padding-inline:10px}.cd{gap:5px}}
+</style>
+</head>
+<body>
+
+<!-- ======================= INTRO (envelope) — JS-only; hidden if scripts fail ======================= -->
+<div class="intro" id="intro" role="dialog" aria-modal="true" aria-labelledby="intro-title">
+  <button class="skip" id="skip-btn" type="button">Skip</button>
+  <p class="intro-kicker" id="intro-title">You are invited</p>
+  <div class="env" aria-hidden="false">
+    <div class="env-back"></div>
+    <div class="env-flap"></div>
+    <div class="env-card"><b>Aarav &amp; Ananya</b><span>14 · 02 · 2027</span></div>
+    <div class="env-pocket"></div>
+    <button class="seal" id="open-btn" type="button" aria-label="Open the invitation">A&amp;A</button>
+  </div>
+  <p class="tap">Tap the seal to open</p>
+</div>
+
+<div id="page">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Music control (shown only if the audio file loads). Never autoplays. -->
+<div class="music" id="music" role="group" aria-label="Background music" hidden>
+  <button id="m-play" type="button" aria-pressed="false" aria-label="Play music" title="Play / pause music">
+    <svg class="i-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+    <svg class="i-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+  </button>
+  <button id="m-mute" type="button" aria-pressed="false" aria-label="Mute music" title="Mute / unmute">
+    <svg class="i-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9zM16 8.5a5 5 0 0 1 0 7v-7zM18.5 6a8.5 8.5 0 0 1 0 12l-1.2-1.2a6.8 6.8 0 0 0 0-9.6z"/></svg>
+    <svg class="i-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9zM16 9.4l1.4-1.4 2.1 2.1 2.1-2.1L23 9.4 20.9 11.5 23 13.6 21.6 15l-2.1-2.1-2.1 2.1L16 13.6l2.1-2.1z"/></svg>
+  </button>
+</div>
+<audio id="bgm" src="assets/romantic_wedding_instrumental.mp3" preload="metadata" loop></audio>
+
+<!-- Inline SVG line art -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <path id="petal" d="M50 44C41 30 41 15 50 5C59 15 59 30 50 44Z"/>
+    <symbol id="flower" viewBox="0 0 100 100">
+      <g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="50" cy="50" r="5"/>
+        <use href="#petal"/><use href="#petal" transform="rotate(45 50 50)"/><use href="#petal" transform="rotate(90 50 50)"/><use href="#petal" transform="rotate(135 50 50)"/>
+        <use href="#petal" transform="rotate(180 50 50)"/><use href="#petal" transform="rotate(225 50 50)"/><use href="#petal" transform="rotate(270 50 50)"/><use href="#petal" transform="rotate(315 50 50)"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ======================= HERO ======================= -->
+<header class="hero" id="top">
+  <!-- DATA: hero photo = assets/couple_hero.jpg -->
+  <img class="hero-img" data-photo src="assets/couple_hero.jpg" alt="Aarav and Ananya together" width="1600" height="1067" fetchpriority="high" decoding="async">
+  <div class="floaters" aria-hidden="true">
+    <svg class="f1"><use href="#flower"/></svg><svg class="f2"><use href="#flower"/></svg>
+    <svg class="f3"><use href="#flower"/></svg><svg class="f4"><use href="#flower"/></svg>
+  </div>
+  <div class="hero-inner">
+    <p class="eyebrow">The Sharma &amp; Reddy families invite you</p>
+    <div class="hero-arch">
+      <svg class="hero-flower" aria-hidden="true"><use href="#flower"/></svg>
+      <h1 id="hero-title"><span>Aarav</span><span class="amp" aria-hidden="true">&amp;</span><span class="sr-only">and</span><span>Ananya</span></h1>
+      <p class="hero-date"><time datetime="2027-02-14">14 February 2027</time> · Bengaluru</p>
+    </div>
+    <p class="hero-line">With love, laughter and blessings, the Sharma &amp; Reddy families invite you to celebrate the beginning of forever.</p>
+    <a class="hero-cue" href="#countdown">Scroll ↓</a>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<!-- ======================= COUNTDOWN ======================= -->
+<!-- DATA: main ceremony 2027-02-14 10:30–12:30, Asia/Kolkata (see CONFIG.timezone) -->
+<section id="countdown" class="dark" data-start="2027-02-14T10:30" data-end="2027-02-14T12:30" aria-labelledby="cd-title">
+  <div class="wrap">
+    <p class="eyebrow reveal">Counting down to</p>
+    <h2 class="display reveal" id="cd-title">The Wedding Ceremony</h2>
+    <p class="cd-when reveal">Sunday, 14 February 2027 · 10:30 AM – 12:30 PM IST<br>The Grand Palace Convention Hall, Bengaluru</p>
+    <div class="cd reveal" id="cd-box" role="timer" aria-label="Time remaining until the wedding ceremony">
+      <div><span id="cd-d">--</span><small>Days</small></div>
+      <div><span id="cd-h">--</span><small>Hours</small></div>
+      <div><span id="cd-m">--</span><small>Minutes</small></div>
+      <div><span id="cd-s">--</span><small>Seconds</small></div>
+    </div>
+    <p class="cd-msg" id="cd-msg" hidden></p>
+  </div>
+</section>
+
+<!-- ======================= FAMILIES ======================= -->
+<!-- DATA: family details exactly as supplied -->
+<section id="families" aria-labelledby="fam-title">
+  <div class="wrap">
+    <p class="eyebrow reveal">The Families</p>
+    <h2 class="display reveal" id="fam-title">Aarav &amp; Ananya</h2>
+    <div class="orn reveal" aria-hidden="true"><svg><use href="#flower"/></svg></div>
+    <div class="fam">
+      <article class="fam-card reveal">
+        <div class="arch"><div class="arch-in ph"><img data-photo loading="lazy" src="assets/aarav_portrait.jpg" alt="Portrait of Aarav Sharma, the groom" width="800" height="1000" decoding="async"></div></div>
+        <p class="role">The Groom</p>
+        <h3>Aarav Sharma</h3>
+        <p>Son of Rajesh Sharma and Sunita Sharma</p>
+      </article>
+      <div class="fam-amp reveal" aria-hidden="true">&amp;</div>
+      <article class="fam-card reveal" style="--d:.1s">
+        <div class="arch"><div class="arch-in ph"><img data-photo loading="lazy" src="assets/ananya_portrait.jpg" alt="Portrait of Ananya Reddy, the bride" width="800" height="1000" decoding="async"></div></div>
+        <p class="role">The Bride</p>
+        <h3>Ananya Reddy</h3>
+        <p>Daughter of Suresh Reddy and Lakshmi Reddy</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= OUR STORY ======================= -->
+<!-- DATA: milestones exactly as supplied; nothing added -->
+<section id="story" class="tint-blush" aria-labelledby="story-title">
+  <div class="wrap">
+    <p class="eyebrow reveal">Our Story</p>
+    <h2 class="display reveal" id="story-title">Milestones</h2>
+    <div class="orn reveal" aria-hidden="true"><svg><use href="#flower"/></svg></div>
+    <div class="arch story-photo reveal"><div class="arch-in ph"><img data-photo loading="lazy" src="assets/first_meeting.jpg" alt="Aarav and Ananya — our first meeting" width="1200" height="1500" decoding="async"></div></div>
+    <ol class="story">
+      <li class="reveal"><time datetime="2019-06-15">15 June 2019</time><br><p>A chance meeting at a college cultural fest.</p></li>
+      <li class="reveal"><time datetime="2020-02-14">14 February 2020</time><br><p>Our first official date.</p></li>
+      <li class="reveal"><time datetime="2022-12-25">25 December 2022</time><br><p>A Christmas evening that became our favourite memory.</p></li>
+      <li class="reveal"><time datetime="2025-08-10">10 August 2025</time><br><p>The beginning of our forever journey.</p></li>
+      <li class="reveal"><time datetime="2026-11-01">1 November 2026</time><br><p>Families officially agreed to the wedding.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ======================= GALLERY ======================= -->
+<!-- DATA: photo list; captions are generic and based only on the supplied photo descriptions -->
+<section id="gallery-section" aria-labelledby="gal-title">
+  <div class="wrap">
+    <p class="eyebrow reveal">Gallery</p>
+    <h2 class="display reveal" id="gal-title">Moments</h2>
+    <p class="lede reveal">Swipe through, or tap a photo to enlarge it.</p>
+  </div>
+  <div class="gallery" id="gallery" tabindex="0" role="region" aria-label="Photo gallery. Scroll sideways to see more photos.">
+    <figure class="gitem reveal"><button class="gbtn" type="button" aria-label="Enlarge photo: Aarav and Ananya"><span class="ph"><img data-photo src="assets/couple_hero.jpg" alt="Aarav and Ananya together" width="1600" height="1067" loading="lazy" decoding="async"></span></button><figcaption>Aarav &amp; Ananya</figcaption></figure>
+    <figure class="gitem reveal"><button class="gbtn" type="button" aria-label="Enlarge photo: Aarav Sharma"><span class="ph"><img data-photo src="assets/aarav_portrait.jpg" alt="Portrait of Aarav Sharma, the groom" width="800" height="1000" loading="lazy" decoding="async"></span></button><figcaption>Aarav Sharma</figcaption></figure>
+    <figure class="gitem reveal"><button class="gbtn" type="button" aria-label="Enlarge photo: Ananya Reddy"><span class="ph"><img data-photo src="assets/ananya_portrait.jpg" alt="Portrait of Ananya Reddy, the bride" width="800" height="1000" loading="lazy" decoding="async"></span></button><figcaption>Ananya Reddy</figcaption></figure>
+    <figure class="gitem reveal"><button class="gbtn" type="button" aria-label="Enlarge photo: our first meeting"><span class="ph"><img data-photo src="assets/first_meeting.jpg" alt="Aarav and Ananya — our first meeting" width="1200" height="1500" loading="lazy" decoding="async"></span></button><figcaption>Our first meeting</figcaption></figure>
+    <figure class="gitem reveal"><button class="gbtn" type="button" aria-label="Enlarge photo: our engagement"><span class="ph"><img data-photo src="assets/engagement.jpg" alt="Aarav and Ananya at their engagement" width="1200" height="1500" loading="lazy" decoding="async"></span></button><figcaption>Our engagement</figcaption></figure>
+    <figure class="gitem reveal"><button class="gbtn" type="button" aria-label="Enlarge photo: both families together"><span class="ph"><img data-photo src="assets/family_photo.jpg" alt="The Sharma and Reddy families together" width="1600" height="1067" loading="lazy" decoding="async"></span></button><figcaption>Both families together</figcaption></figure>
+  </div>
+  <div class="row gnav" id="gnav" hidden>
+    <button class="btn" type="button" id="g-prev" aria-label="Scroll gallery back">← Previous</button>
+    <button class="btn" type="button" id="g-next" aria-label="Scroll gallery forward">Next →</button>
+  </div>
+</section>
+
+<!-- ======================= SCHEDULE ======================= -->
+<!-- DATA: events in chronological order. data-start/end are LOCAL times in CONFIG.timezone (IST).
+     Mata Pujan and Baraat/Pheras were not supplied, so they are omitted. To add a custom, copy an <li class="ev"> block. -->
+<section id="schedule" class="tint-blush" aria-labelledby="sch-title">
+  <div class="wrap">
+    <p class="eyebrow reveal">Schedule</p>
+    <h2 class="display reveal" id="sch-title">Celebrations</h2>
+    <div class="orn reveal" aria-hidden="true"><svg><use href="#flower"/></svg></div>
+    <p class="note reveal">All times are India Standard Time (IST). Calendar buttons open a draft in your calendar app — you choose whether to save it. Nothing is added automatically.</p>
+
+    <ol class="timeline">
+      <li class="ev reveal" data-id="mehendi" data-title="Mehendi" data-start="2027-02-12T16:00" data-end="2027-02-12T19:00" data-venue="Jasmine Garden" data-address="Bengaluru" data-dress="Floral &amp; Pastel" data-theme="Mint Green" style="--c1:#a8dcc0">
+        <span class="dot" aria-hidden="true"></span>
+        <article class="card">
+          <p class="when"><time datetime="2027-02-12">Friday, 12 February 2027</time></p>
+          <h3>Mehendi</h3>
+          <dl class="meta">
+            <div><dt>Time</dt><dd>4:00 PM – 7:00 PM IST</dd></div>
+            <div><dt>Venue</dt><dd>Jasmine Garden, Bengaluru</dd></div>
+            <div><dt>Dress code</dt><dd>Floral &amp; Pastel</dd></div>
+            <div><dt>Colour theme</dt><dd><span class="sw" aria-hidden="true"></span>Mint Green</dd></div>
+          </dl>
+          <div class="actions"><a class="btn btn-solid" data-maps href="https://www.google.com/maps/search/?api=1&amp;query=Jasmine%20Garden%2C%20Bengaluru" target="_blank" rel="noopener">Directions</a></div>
+        </article>
+      </li>
+
+      <li class="ev reveal" data-id="sangeet" data-title="Sangeet Night" data-start="2027-02-13T19:00" data-end="2027-02-13T23:00" data-venue="Royal Orchid Banquet Hall" data-address="Bengaluru" data-dress="Glamorous Ethnic" data-theme="Royal Purple" style="--c1:#5b3a8c">
+        <span class="dot" aria-hidden="true"></span>
+        <article class="card">
+          <p class="when"><time datetime="2027-02-13">Saturday, 13 February 2027</time></p>
+          <h3>Sangeet Night</h3>
+          <dl class="meta">
+            <div><dt>Time</dt><dd>7:00 PM – 11:00 PM IST</dd></div>
+            <div><dt>Venue</dt><dd>Royal Orchid Banquet Hall, Bengaluru</dd></div>
+            <div><dt>Dress code</dt><dd>Glamorous Ethnic</dd></div>
+            <div><dt>Colour theme</dt><dd><span class="sw" aria-hidden="true"></span>Royal Purple</dd></div>
+          </dl>
+          <div class="actions"><a class="btn btn-solid" data-maps href="https://www.google.com/maps/search/?api=1&amp;query=Royal%20Orchid%20Banquet%20Hall%2C%20Bengaluru" target="_blank" rel="noopener">Directions</a></div>
+        </article>
+      </li>
+
+      <li class="ev reveal" data-id="haldi" data-title="Haldi Ceremony" data-start="2027-02-14T07:00" data-end="2027-02-14T09:00" data-venue="Sharma Residence, Jayanagar" data-address="Bengaluru" data-dress="Yellow &amp; White" data-theme="Sunshine Yellow" style="--c1:#f4c430">
+        <span class="dot" aria-hidden="true"></span>
+        <article class="card">
+          <p class="when"><time datetime="2027-02-14">Sunday, 14 February 2027</time></p>
+          <h3>Haldi Ceremony</h3>
+          <dl class="meta">
+            <div><dt>Time</dt><dd>7:00 AM – 9:00 AM IST</dd></div>
+            <div><dt>Venue</dt><dd>Sharma Residence, Jayanagar, Bengaluru</dd></div>
+            <div><dt>Dress code</dt><dd>Yellow &amp; White</dd></div>
+            <div><dt>Colour theme</dt><dd><span class="sw" aria-hidden="true"></span>Sunshine Yellow</dd></div>
+          </dl>
+          <div class="actions"><a class="btn btn-solid" data-maps href="https://www.google.com/maps/search/?api=1&amp;query=Sharma%20Residence%2C%20Jayanagar%2C%20Bengaluru" target="_blank" rel="noopener">Directions</a></div>
+        </article>
+      </li>
+
+      <li class="ev reveal" data-id="wedding" data-title="Wedding Ceremony" data-start="2027-02-14T10:30" data-end="2027-02-14T12:30" data-venue="The Grand Palace Convention Hall" data-address="45 Palace Road, Bengaluru, Karnataka 560001" data-dress="Traditional Silk" data-theme="Maroon &amp; Gold" style="--c1:#7a1f2b;--c2:#c9a96a">
+        <span class="dot" aria-hidden="true"></span>
+        <article class="card">
+          <p class="when"><time datetime="2027-02-14">Sunday, 14 February 2027</time></p>
+          <h3>Wedding Ceremony</h3>
+          <dl class="meta">
+            <div><dt>Time</dt><dd>10:30 AM – 12:30 PM IST</dd></div>
+            <div><dt>Venue</dt><dd>The Grand Palace Convention Hall<br>45 Palace Road, Bengaluru, Karnataka 560001</dd></div>
+            <div><dt>Dress code</dt><dd>Traditional Silk</dd></div>
+            <div><dt>Colour theme</dt><dd><span class="sw" aria-hidden="true"></span>Maroon &amp; Gold</dd></div>
+          </dl>
+          <div class="actions"><a class="btn btn-solid" data-maps href="https://maps.google.com/?q=Palace+Road+Bengaluru" target="_blank" rel="noopener">Directions</a></div>
+        </article>
+      </li>
+
+      <li class="ev reveal" data-id="reception" data-title="Wedding Reception" data-start="2027-02-14T19:00" data-end="2027-02-14T22:00" data-venue="The Grand Palace Convention Hall" data-address="45 Palace Road, Bengaluru, Karnataka 560001" data-dress="Formal &amp; Elegant" data-theme="Champagne &amp; Ivory" style="--c1:#ead9b5;--c2:#fffaf0">
+        <span class="dot" aria-hidden="true"></span>
+        <article class="card">
+          <p class="when"><time datetime="2027-02-14">Sunday, 14 February 2027</time></p>
+          <h3>Wedding Reception</h3>
+          <dl class="meta">
+            <div><dt>Time</dt><dd>7:00 PM – 10:00 PM IST</dd></div>
+            <div><dt>Venue</dt><dd>The Grand Palace Convention Hall<br>45 Palace Road, Bengaluru, Karnataka 560001</dd></div>
+            <div><dt>Dress code</dt><dd>Formal &amp; Elegant</dd></div>
+            <div><dt>Colour theme</dt><dd><span class="sw" aria-hidden="true"></span>Champagne &amp; Ivory</dd></div>
+          </dl>
+          <div class="actions"><a class="btn btn-solid" data-maps href="https://maps.google.com/?q=Palace+Road+Bengaluru" target="_blank" rel="noopener">Directions</a></div>
+        </article>
+      </li>
+    </ol>
+
+    <div class="row reveal"><button class="btn btn-solid" type="button" id="ics-all" hidden>Download full itinerary (.ics)</button></div>
+  </div>
+</section>
+
+<!-- ======================= DIRECTIONS & TRAVEL ======================= -->
+<!-- DATA: venues + travel. Links without a supplied URL are Google Maps search links built from the venue name. -->
+<section id="directions" class="tint-sage" aria-labelledby="dir-title">
+  <div class="wrap">
+    <p class="eyebrow reveal">Directions</p>
+    <h2 class="display reveal" id="dir-title">Finding Your Way</h2>
+    <div class="orn reveal" aria-hidden="true"><svg><use href="#flower"/></svg></div>
+    <div class="vgrid">
+      <article class="vcard reveal"><span class="for">Mehendi</span><h3>Jasmine Garden</h3><p>Bengaluru</p><a class="btn btn-solid" href="https://www.google.com/maps/search/?api=1&amp;query=Jasmine%20Garden%2C%20Bengaluru" target="_blank" rel="noopener">Open in Maps</a></article>
+      <article class="vcard reveal"><span class="for">Sangeet Night</span><h3>Royal Orchid Banquet Hall</h3><p>Bengaluru</p><a class="btn btn-solid" href="https://www.google.com/maps/search/?api=1&amp;query=Royal%20Orchid%20Banquet%20Hall%2C%20Bengaluru" target="_blank" rel="noopener">Open in Maps</a></article>
+      <article class="vcard reveal"><span class="for">Haldi Ceremony</span><h3>Sharma Residence</h3><p>Jayanagar, Bengaluru</p><a class="btn btn-solid" href="https://www.google.com/maps/search/?api=1&amp;query=Sharma%20Residence%2C%20Jayanagar%2C%20Bengaluru" target="_blank" rel="noopener">Open in Maps</a></article>
+      <article class="vcard reveal"><span class="for">Wedding &amp; Reception</span><h3>The Grand Palace Convention Hall</h3><p>45 Palace Road, Bengaluru, Karnataka 560001</p><a class="btn btn-solid" href="https://maps.google.com/?q=Palace+Road+Bengaluru" target="_blank" rel="noopener">Open in Maps</a></article>
+    </div>
+
+    <div class="travel">
+      <div class="reveal">
+        <h3>Getting here</h3>
+        <ul>
+          <li><span>Kempegowda International Airport, Bengaluru</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Kempegowda%20International%20Airport%2C%20Bengaluru" target="_blank" rel="noopener">Map<span class="sr-only"> for the airport</span></a></li>
+          <li><span>KSR Bengaluru City Junction (railway station)</span><a href="https://www.google.com/maps/search/?api=1&amp;query=KSR%20Bengaluru%20City%20Junction" target="_blank" rel="noopener">Map<span class="sr-only"> for the railway station</span></a></li>
+        </ul>
+      </div>
+      <div class="reveal" style="--d:.1s">
+        <h3>Suggested hotels</h3>
+        <ul>
+          <li><span>The Oberoi Bengaluru</span><a href="https://www.google.com/maps/search/?api=1&amp;query=The%20Oberoi%20Bengaluru" target="_blank" rel="noopener">Map<span class="sr-only"> for The Oberoi Bengaluru</span></a></li>
+          <li><span>ITC Gardenia</span><a href="https://www.google.com/maps/search/?api=1&amp;query=ITC%20Gardenia%20Bengaluru" target="_blank" rel="noopener">Map<span class="sr-only"> for ITC Gardenia</span></a></li>
+          <li><span>Taj West End</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Taj%20West%20End%20Bengaluru" target="_blank" rel="noopener">Map<span class="sr-only"> for Taj West End</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= RSVP ======================= -->
+<!-- DATA: contact person + number. Keep data-number in sync with the phone numbers shown. -->
+<section id="rsvp" class="dark" aria-labelledby="rsvp-title">
+  <div class="wrap">
+    <p class="eyebrow reveal">RSVP</p>
+    <h2 class="display reveal" id="rsvp-title">Will you join us?</h2>
+    <p class="lede reveal">Tell us you are coming. This opens a ready-written WhatsApp message to our contact — you press send yourself.</p>
+    <form class="rsvp-box reveal" id="rsvp-form" novalidate>
+      <div class="field"><label for="g-name">Your name</label><input id="g-name" name="name" type="text" autocomplete="name" required></div>
+      <div class="field"><label for="g-attend">Will you attend?</label>
+        <select id="g-attend" name="attend" required>
+          <option value="">Please choose…</option>
+          <option value="yes">Joyfully attending</option>
+          <option value="no">Regretfully unable to attend</option>
+        </select></div>
+      <div class="field"><label for="g-count">Number of guests including you (optional)</label><input id="g-count" name="count" type="number" min="1" max="20" inputmode="numeric"></div>
+      <fieldset class="field" id="g-events" hidden><legend>Functions you plan to attend</legend></fieldset>
+      <a class="btn btn-gold" id="wa-link" data-contact="Rahul Sharma" data-number="919876543210" style="width:100%" href="https://wa.me/919876543210?text=Namaste%20Rahul%2C%20I%20would%20like%20to%20RSVP%20for%20Aarav%20%26%20Ananya%27s%20wedding." target="_blank" rel="noopener">RSVP on WhatsApp</a>
+      <p class="status" id="rsvp-status" role="status"></p>
+      <p class="fine">No response is recorded on this page. Your RSVP only counts once you send the WhatsApp message.</p>
+    </form>
+    <div class="contact reveal">
+      <p>RSVP contact: <strong>Rahul Sharma</strong></p>
+      <div class="row">
+        <a class="btn" href="tel:+919876543210">Call +91 98765 43210</a>
+        <a class="btn" href="https://wa.me/919876543210" target="_blank" rel="noopener">WhatsApp +91 98765 43210</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= BLESSINGS ======================= -->
+<section id="blessings" aria-labelledby="bless-title">
+  <div class="wrap">
+    <p class="eyebrow reveal">Blessings</p>
+    <h2 class="display reveal" id="bless-title">With Love &amp; Blessings</h2>
+    <div class="arch reveal" style="width:min(100%,320px);margin-top:34px"><div class="arch-in ph"><img data-photo loading="lazy" src="assets/family_photo.jpg" alt="The Sharma and Reddy families together" width="1600" height="1067" decoding="async"></div></div>
+    <p class="close-line reveal">With love, laughter and blessings, the Sharma &amp; Reddy families invite you to celebrate the beginning of forever.</p>
+    <p class="parents reveal">Rajesh Sharma &amp; Sunita Sharma<br>Suresh Reddy &amp; Lakshmi Reddy</p>
+    <div class="row reveal">
+      <button class="btn btn-solid" type="button" id="share-btn">Share invitation</button>
+      <button class="btn" type="button" id="copy-btn">Copy invitation link</button>
+    </div>
+    <p class="status" id="share-status" role="status" style="color:var(--gold-deep)"></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <b>Aarav &amp; Ananya</b>
+  14 February 2027 · Bengaluru<br>
+  <a href="#top">Back to top</a>
+</footer>
+
+<nav class="dock" aria-label="Quick navigation">
+  <a href="#schedule">Schedule</a>
+  <a href="#directions">Directions</a>
+  <a href="#rsvp">RSVP</a>
+</nav>
+</div><!-- /#page -->
+
+<!-- ======================= LIGHTBOX ======================= -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+  <button class="lb-close" id="lb-close" type="button" aria-label="Close photo viewer">×</button>
+  <button id="lb-prev" type="button" aria-label="Previous photo">‹</button>
+  <figure class="lb-fig">
+    <img id="lb-img" alt="">
+    <div class="lb-miss" id="lb-miss" hidden>A &amp; A</div>
+    <figcaption id="lb-cap"></figcaption>
+  </figure>
+  <button id="lb-next" type="button" aria-label="Next photo">›</button>
+</div>
+
+<noscript><p style="text-align:center;padding:16px;background:#f1e4c8;margin:0 0 90px">Scripts are off: the countdown, calendar buttons and gallery viewer are unavailable, but all details, directions and the WhatsApp RSVP link above still work.</p></noscript>
+
+<script>
+(function () {
+'use strict';
+
+/* ===================== EDITABLE CONFIGURATION ===================== */
+var CONFIG = {
+  timezone: 'Asia/Kolkata',                 // IANA zone for every time in the HTML data-start / data-end attributes
+  coupleShort: 'Aarav & Ananya',
+  hostedBy: 'the Sharma & Reddy families',
+  publicUrl: '',                            // AFTER DEPLOYMENT: 'https://your-domain.example/' (blank = current address)
+  shareTitle: 'Aarav & Ananya - Wedding Invitation',
+  shareText: 'You are invited to celebrate the wedding of Aarav & Ananya on 14 February 2027 in Bengaluru.',
+  duringMessage: 'The ceremony is underway - let the celebration begin!',
+  afterMessage: 'Thank you for celebrating with us. With love and gratitude, Aarav & Ananya.'
+};
+/* ================================================================== */
+
+var root = document.documentElement;
+var reduced = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+function $(s, r) { return (r || document).querySelector(s); }
+function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+function safe(name, fn) { try { fn(); } catch (err) { if (window.console) console.warn('[invitation] ' + name + ' failed:', err); } }
+
+/* PURE-START (date, calendar, ICS and message helpers; no DOM access) */
+function pad(n) { return n < 10 ? '0' + n : '' + n; }
+function parseLocal(s) {
+  var m = /^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})$/.exec(s || '');
+  return m ? { y: +m[1], mo: +m[2], d: +m[3], h: +m[4], mi: +m[5] } : null;
+}
+function tzOffsetMs(ts, tz) {
+  var f = new Intl.DateTimeFormat('en-US', { timeZone: tz, hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit' });
+  var p = {};
+  f.formatToParts(new Date(ts)).forEach(function (x) { p[x.type] = x.value; });
+  var asUtc = Date.UTC(+p.year, +p.month - 1, +p.day, +p.hour % 24, +p.minute, +p.second);
+  return asUtc - Math.floor(ts / 1000) * 1000;
+}
+function zonedToUtc(local, tz) {
+  var l = parseLocal(local);
+  if (!l) return null;
+  var guess = Date.UTC(l.y, l.mo - 1, l.d, l.h, l.mi), off, utc;
+  try {
+    off = tzOffsetMs(guess, tz);
+    utc = guess - off;
+    var off2 = tzOffsetMs(utc, tz);
+    if (off2 !== off) utc = guess - off2;
+  } catch (e) {
+    if (tz === 'Asia/Kolkata') utc = guess - 19800000; else return null;
+  }
+  return utc;
+}
+function fmtUtc(ms) {
+  var d = new Date(ms);
+  return d.getUTCFullYear() + pad(d.getUTCMonth() + 1) + pad(d.getUTCDate()) + 'T' + pad(d.getUTCHours()) + pad(d.getUTCMinutes()) + pad(d.getUTCSeconds()) + 'Z';
+}
+function icsEscape(s) {
+  return String(s == null ? '' : s).replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\r\n|\r|\n/g, '\\n');
+}
+function foldLine(line) {
+  var enc = new TextEncoder(), out = '', cur = '', bytes = 0;
+  Array.from(line).forEach(function (ch) {
+    var b = enc.encode(ch).length;
+    if (bytes + b > 75) { out += cur + '\r\n '; cur = ''; bytes = 1; }
+    cur += ch; bytes += b;
+  });
+  return out + cur;
+}
+function veventLines(ev, stampMs) {
+  return [
+    'BEGIN:VEVENT',
+    'UID:' + ev.uid,
+    'DTSTAMP:' + fmtUtc(stampMs),
+    'DTSTART:' + fmtUtc(ev.startMs),
+    'DTEND:' + fmtUtc(ev.endMs),
+    'SUMMARY:' + icsEscape(ev.title),
+    'LOCATION:' + icsEscape(ev.location),
+    'DESCRIPTION:' + icsEscape(ev.details),
+    'END:VEVENT'
+  ];
+}
+function buildIcs(events, stampMs, calName) {
+  var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Aarav and Ananya Wedding//Invitation//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'X-WR-CALNAME:' + icsEscape(calName)];
+  events.forEach(function (ev) { lines = lines.concat(veventLines(ev, stampMs)); });
+  lines.push('END:VCALENDAR');
+  return lines.map(foldLine).join('\r\n') + '\r\n';
+}
+function gcalUrl(ev, tz) {
+  return 'https://calendar.google.com/calendar/render?action=TEMPLATE' +
+    '&text=' + encodeURIComponent(ev.title) +
+    '&dates=' + fmtUtc(ev.startMs) + '/' + fmtUtc(ev.endMs) +
+    '&details=' + encodeURIComponent(ev.details) +
+    '&location=' + encodeURIComponent(ev.location) +
+    '&ctz=' + encodeURIComponent(tz);
+}
+function waText(o) {
+  var t = 'Namaste ' + o.contactFirst + ', this is ' + o.name + '. ';
+  if (o.attend === 'yes') {
+    t += 'I will joyfully attend ' + o.couple + "'s wedding celebrations in Bengaluru.";
+    if (o.events && o.events.length) t += ' Functions I plan to attend: ' + o.events.join(', ') + '.';
+    if (o.count) t += ' Guests including me: ' + o.count + '.';
+  } else {
+    t += 'Regretfully, I will not be able to attend ' + o.couple + "'s wedding. Sending love and blessings!";
+  }
+  return t;
+}
+/* PURE-END */
+
+function pageUrl() { return CONFIG.publicUrl || window.location.href.split('#')[0]; }
+
+/* ---------------- Photo fallbacks (missing files never break the layout) ---------------- */
+function initPhotos() {
+  $$('img[data-photo]').forEach(function (img) {
+    var host = img.closest('.ph') || img.parentElement;
+    function miss() { img.classList.add('is-missing'); if (host) host.classList.add('has-missing'); }
+    function ok() { img.classList.remove('is-missing'); if (host) host.classList.remove('has-missing'); }
+    img.addEventListener('error', miss);
+    img.addEventListener('load', ok);
+    if (img.complete && img.naturalWidth === 0 && img.getAttribute('loading') !== 'lazy') miss();
+  });
+}
+
+/* ---------------- Intro envelope ---------------- */
+function initIntro() {
+  var intro = $('#intro'), page = $('#page');
+  if (!intro) return;
+  var openBtn = $('#open-btn'), skipBtn = $('#skip-btn'), done = false;
+  root.classList.add('intro-ready', 'intro-open');
+  if (page && 'inert' in page) page.inert = true;
+  function finish() {
+    intro.hidden = true;
+    root.classList.remove('intro-open');
+    root.classList.add('revealed');
+    if (page && 'inert' in page) page.inert = false;
+    var h = $('#hero-title');
+    if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); }
+    window.scrollTo(0, 0);
+  }
+  function leave(delay, fade) {
+    if (done) return; done = true;
+    if (reduced) { finish(); return; }
+    setTimeout(function () { intro.classList.add('is-leaving'); }, delay);
+    setTimeout(finish, delay + fade);
+  }
+  openBtn.addEventListener('click', function () {
+    if (done) return;
+    if (reduced) { leave(0, 0); return; }
+    intro.classList.add('is-open');
+    leave(1900, 700);
+  });
+  skipBtn.addEventListener('click', function () { leave(0, 350); });
+  intro.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') { leave(0, 350); return; }
+    if (e.key === 'Tab') {
+      var items = [skipBtn, openBtn], i = items.indexOf(document.activeElement);
+      if (e.shiftKey && i <= 0) { e.preventDefault(); items[1].focus(); }
+      else if (!e.shiftKey && i === 1) { e.preventDefault(); items[0].focus(); }
+    }
+  });
+  openBtn.focus();
+}
+
+/* ---------------- Countdown ---------------- */
+function initCountdown() {
+  var sec = $('#countdown');
+  if (!sec) return;
+  var s = zonedToUtc(sec.dataset.start, CONFIG.timezone), e = zonedToUtc(sec.dataset.end, CONFIG.timezone);
+  if (s == null) { $('#cd-box').hidden = true; return; }
+  if (e == null) e = s;
+  var els = { d: $('#cd-d'), h: $('#cd-h'), m: $('#cd-m'), s: $('#cd-s') }, msg = $('#cd-msg'), timer;
+  function set(el, v) { var t = pad(v); if (el.textContent !== t) el.textContent = t; }
+  function tick() {
+    var now = Date.now(), diff = s - now;
+    if (diff > 0) {
+      var t = Math.floor(diff / 1000);
+      set(els.d, Math.floor(t / 86400)); set(els.h, Math.floor(t % 86400 / 3600)); set(els.m, Math.floor(t % 3600 / 60)); set(els.s, t % 60);
+      msg.hidden = true;
+    } else {
+      set(els.d, 0); set(els.h, 0); set(els.m, 0); set(els.s, 0);
+      msg.textContent = now < e ? CONFIG.duringMessage : CONFIG.afterMessage;
+      msg.hidden = false;
+      if (now >= e) clearInterval(timer);
+    }
+  }
+  timer = setInterval(tick, 1000);
+  tick();
+}
+
+/* ---------------- Scroll reveals, sparks ---------------- */
+function initReveals() {
+  var els = $$('.reveal');
+  if (reduced || !('IntersectionObserver' in window)) return;
+  root.classList.add('reveal-ready');
+  els.forEach(function (el, i) {
+    if (!el.style.getPropertyValue('--d')) el.style.setProperty('--d', ((i % 4) * 0.08) + 's');
+  });
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+  }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+  els.forEach(function (el) { io.observe(el); });
+}
+function initSparks() {
+  if (reduced) return;
+  var hero = $('.hero'); if (!hero) return;
+  var box = document.createElement('div');
+  box.className = 'floaters'; box.setAttribute('aria-hidden', 'true');
+  for (var i = 0; i < 12; i++) {
+    var sp = document.createElement('span');
+    sp.className = 'spark';
+    sp.style.left = (Math.random() * 100) + '%';
+    sp.style.setProperty('--t', (11 + Math.random() * 9) + 's');
+    sp.style.setProperty('--dl', (-Math.random() * 14) + 's');
+    sp.style.width = sp.style.height = (2 + Math.random() * 3) + 'px';
+    box.appendChild(sp);
+  }
+  hero.appendChild(box);
+}
+
+/* ---------------- Gallery + lightbox ---------------- */
+function initGallery() {
+  var gal = $('#gallery'); if (!gal) return;
+  var items = $$('.gitem', gal), lb = $('#lb'), lbImg = $('#lb-img'), lbMiss = $('#lb-miss'), lbCap = $('#lb-cap');
+  var closeBtn = $('#lb-close'), prevBtn = $('#lb-prev'), nextBtn = $('#lb-next'), page = $('#page');
+  var idx = 0, lastFocus = null, startX = null;
+  var nav = $('#gnav');
+  if (nav) {
+    nav.hidden = false;
+    var step = function (dir) { gal.scrollBy({ left: dir * Math.max(240, gal.clientWidth * 0.8), behavior: reduced ? 'auto' : 'smooth' }); };
+    $('#g-prev').addEventListener('click', function () { step(-1); });
+    $('#g-next').addEventListener('click', function () { step(1); });
+  }
+  function show(i) {
+    idx = (i + items.length) % items.length;
+    var it = items[idx], img = $('img', it), cap = $('figcaption', it).textContent;
+    var missing = img.classList.contains('is-missing') || (img.complete && img.naturalWidth === 0);
+    lbMiss.hidden = !missing; lbImg.hidden = missing;
+    if (!missing) { lbImg.src = img.currentSrc || img.src; lbImg.alt = img.alt; }
+    lbCap.textContent = cap;
+  }
+  function open(i, trigger) {
+    lastFocus = trigger || document.activeElement;
+    show(i);
+    lb.hidden = false;
+    root.classList.add('lb-open');
+    if (page && 'inert' in page) page.inert = true;
+    closeBtn.focus();
+  }
+  function close() {
+    lb.hidden = true;
+    root.classList.remove('lb-open');
+    if (page && 'inert' in page) page.inert = false;
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  items.forEach(function (it, i) {
+    $('.gbtn', it).addEventListener('click', function (e) { open(i, e.currentTarget); });
+  });
+  closeBtn.addEventListener('click', close);
+  prevBtn.addEventListener('click', function () { show(idx - 1); });
+  nextBtn.addEventListener('click', function () { show(idx + 1); });
+  lb.addEventListener('click', function (e) { if (e.target === lb) close(); });
+  lb.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') { e.preventDefault(); close(); }
+    else if (e.key === 'ArrowLeft') show(idx - 1);
+    else if (e.key === 'ArrowRight') show(idx + 1);
+    else if (e.key === 'Tab') {
+      var f = [closeBtn, prevBtn, nextBtn], i = f.indexOf(document.activeElement);
+      if (e.shiftKey && i <= 0) { e.preventDefault(); f[2].focus(); }
+      else if (!e.shiftKey && i === 2) { e.preventDefault(); f[0].focus(); }
+    }
+  });
+  lb.addEventListener('touchstart', function (e) { startX = e.touches[0].clientX; }, { passive: true });
+  lb.addEventListener('touchend', function (e) {
+    if (startX == null) return;
+    var dx = e.changedTouches[0].clientX - startX; startX = null;
+    if (Math.abs(dx) > 50) show(idx + (dx < 0 ? 1 : -1));
+  }, { passive: true });
+}
+
+/* ---------------- Calendar buttons and .ics downloads ---------------- */
+function readEvents() {
+  var list = [];
+  $$('.ev').forEach(function (el) {
+    var d = el.dataset, s = zonedToUtc(d.start, CONFIG.timezone), e = zonedToUtc(d.end, CONFIG.timezone);
+    if (s == null || e == null || e <= s) { if (window.console) console.warn('[invitation] skipped event with invalid times:', d.id); return; }
+    var mapEl = $('a[data-maps]', el), maps = mapEl ? mapEl.href : '';
+    var location = d.venue + (d.address ? ', ' + d.address : '');
+    var title = d.title + ' - ' + CONFIG.coupleShort + ' Wedding';
+    var details = d.title + ' for the wedding of ' + CONFIG.coupleShort + '.\n' +
+      'Dress code: ' + d.dress + '\nColour theme: ' + d.theme + '\n' +
+      (maps ? 'Directions: ' + maps + '\n' : '') + 'Hosted by ' + CONFIG.hostedBy + '. Times are in India Standard Time (IST).';
+    list.push({ el: el, id: d.id, uid: 'aarav-ananya-2027-' + d.id + '@wedding-invitation', title: title, location: location, details: details, startMs: s, endMs: e });
+  });
+  return list;
+}
+function download(name, text) {
+  var blob = new Blob([text], { type: 'text/calendar;charset=utf-8' });
+  var url = URL.createObjectURL(blob), a = document.createElement('a');
+  a.href = url; a.download = name; document.body.appendChild(a); a.click();
+  setTimeout(function () { document.body.removeChild(a); URL.revokeObjectURL(url); }, 1000);
+}
+function initCalendar() {
+  var events = readEvents();
+  if (!events.length) return;
+  var stamp = Date.now();
+  events.forEach(function (ev) {
+    var box = $('.actions', ev.el); if (!box) return;
+    var g = document.createElement('a');
+    g.className = 'btn'; g.textContent = 'Add to Google Calendar';
+    g.href = gcalUrl(ev, CONFIG.timezone); g.target = '_blank'; g.rel = 'noopener';
+    g.setAttribute('aria-label', 'Add ' + ev.el.dataset.title + ' to Google Calendar (opens a draft)');
+    var b = document.createElement('button');
+    b.className = 'btn'; b.type = 'button'; b.textContent = 'Download .ics';
+    b.setAttribute('aria-label', 'Download ' + ev.el.dataset.title + ' as an .ics calendar file');
+    b.addEventListener('click', function () { download(ev.id + '.ics', buildIcs([ev], Date.now(), ev.title)); });
+    box.appendChild(g); box.appendChild(b);
+  });
+  var all = $('#ics-all');
+  if (all) {
+    all.hidden = false;
+    all.addEventListener('click', function () {
+      var sorted = events.slice().sort(function (a, b) { return a.startMs - b.startMs; });
+      download('aarav-ananya-wedding-itinerary.ics', buildIcs(sorted, Date.now(), CONFIG.coupleShort + ' Wedding'));
+    });
+  }
+}
+
+/* ---------------- WhatsApp RSVP (guest sends the message themselves) ---------------- */
+function initRsvp() {
+  var link = $('#wa-link'), form = $('#rsvp-form'); if (!link || !form) return;
+  var name = $('#g-name'), attend = $('#g-attend'), count = $('#g-count'), box = $('#g-events'), status = $('#rsvp-status');
+  var number = (link.dataset.number || '').replace(/\D/g, ''), first = (link.dataset.contact || '').split(' ')[0] || 'there';
+  if (!number) { link.hidden = true; return; }
+  $$('.ev').forEach(function (el) {
+    var l = document.createElement('label'), c = document.createElement('input');
+    l.className = 'chk'; c.type = 'checkbox'; c.value = el.dataset.title; c.checked = true;
+    l.appendChild(c); l.appendChild(document.createTextNode(el.dataset.title));
+    box.appendChild(l);
+  });
+  box.hidden = false;
+  function update() {
+    var chosen = $$('input[type=checkbox]:checked', box).map(function (c) { return c.value; });
+    var all = $$('input[type=checkbox]', box).length;
+    var text = waText({ contactFirst: first, name: name.value.trim() || '[your name]', attend: attend.value || 'yes', couple: CONFIG.coupleShort, events: chosen.length === all ? [] : chosen, count: count.value });
+    link.href = 'https://wa.me/' + number + '?text=' + encodeURIComponent(text);
+    box.style.display = attend.value === 'no' ? 'none' : '';
+  }
+  form.addEventListener('input', update);
+  form.addEventListener('change', update);
+  form.addEventListener('submit', function (e) { e.preventDefault(); });
+  link.addEventListener('click', function (e) {
+    if (!name.value.trim()) { e.preventDefault(); status.textContent = 'Please enter your name first.'; name.focus(); return; }
+    if (!attend.value) { e.preventDefault(); status.textContent = 'Please choose whether you can attend.'; attend.focus(); return; }
+    update();
+    status.textContent = 'WhatsApp should open with your message ready. Please press send there to complete your RSVP.';
+  });
+  update();
+}
+
+/* ---------------- Share / copy link ---------------- */
+function initShare() {
+  var share = $('#share-btn'), copy = $('#copy-btn'), status = $('#share-status');
+  if (!share || !copy) return;
+  function say(t) { status.textContent = t; }
+  function legacyCopy(url) {
+    var ta = document.createElement('textarea');
+    ta.value = url; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(ta);
+    return ok;
+  }
+  function copyLink() {
+    var url = pageUrl();
+    function fallback() { say(legacyCopy(url) ? 'Invitation link copied.' : 'Copy this link manually: ' + url); }
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(function () { say('Invitation link copied.'); }, fallback);
+    else fallback();
+  }
+  copy.addEventListener('click', copyLink);
+  share.addEventListener('click', function () {
+    if (navigator.share) {
+      navigator.share({ title: CONFIG.shareTitle, text: CONFIG.shareText, url: pageUrl() }).catch(function (e) { if (!e || e.name !== 'AbortError') copyLink(); });
+    } else copyLink();
+  });
+}
+
+/* ---------------- Music (never autoplays; hidden if the file is missing) ---------------- */
+function initMusic() {
+  var a = $('#bgm'), box = $('#music'); if (!a || !box) return;
+  var play = $('#m-play'), mute = $('#m-mute');
+  function show() { box.hidden = false; }
+  a.addEventListener('loadedmetadata', show);
+  a.addEventListener('canplay', show);
+  a.addEventListener('error', function () { box.hidden = true; });
+  if (a.readyState >= 1) show();
+  if (a.error) box.hidden = true;
+  a.volume = 0.6;
+  function sync() {
+    play.setAttribute('aria-pressed', a.paused ? 'false' : 'true');
+    play.setAttribute('aria-label', a.paused ? 'Play music' : 'Pause music');
+    mute.setAttribute('aria-pressed', a.muted ? 'true' : 'false');
+    mute.setAttribute('aria-label', a.muted ? 'Unmute music' : 'Mute music');
+  }
+  a.addEventListener('play', sync); a.addEventListener('pause', sync); a.addEventListener('volumechange', sync);
+  play.addEventListener('click', function () {
+    if (a.paused) { var p = a.play(); if (p && p.catch) p.catch(function () { sync(); }); } else a.pause();
+  });
+  mute.addEventListener('click', function () { a.muted = !a.muted; sync(); });
+  sync();
+}
+
+safe('intro', initIntro);
+safe('photos', initPhotos);
+safe('countdown', initCountdown);
+safe('reveals', initReveals);
+safe('sparks', initSparks);
+safe('gallery', initGallery);
+safe('calendar', initCalendar);
+safe('rsvp', initRsvp);
+safe('share', initShare);
+safe('music', initMusic);
+})();
+</script>
+</body>
+</html>
